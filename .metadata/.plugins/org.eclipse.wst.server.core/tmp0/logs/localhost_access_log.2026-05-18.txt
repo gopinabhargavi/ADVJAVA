@@ -1,0 +1,16 @@
+127.0.0.1 - - [18/May/2026:11:35:10 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [18/May/2026:11:35:12 +0530] "GET /EmployeeManagementSystem/index.jsp HTTP/1.1" 200 5370
+0:0:0:0:0:0:0:1 - - [18/May/2026:11:35:12 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [18/May/2026:11:36:01 +0530] "GET /EmployeeManagementSystem/register.jsp HTTP/1.1" 200 6690
+127.0.0.1 - - [18/May/2026:12:53:19 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [18/May/2026:12:53:19 +0530] "GET /EmployeeManagementSystem/register.jsp HTTP/1.1" 200 6690
+0:0:0:0:0:0:0:1 - - [18/May/2026:12:56:21 +0530] "GET /EmployeeManagementSystem/save?name=Bhargavi+Gopina&email=bhargavigopina777%40gmail.com&password=Shibal%40123&age=23&gender=female&mobile=7993069563&department=Cse&address=Poranki%2CVijayawada%2C%0D%0A HTTP/1.1" 200 6791
+127.0.0.1 - - [18/May/2026:13:01:41 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [18/May/2026:13:01:41 +0530] "GET /EmployeeManagementSystem/register.jsp HTTP/1.1" 200 6690
+0:0:0:0:0:0:0:1 - - [18/May/2026:13:02:41 +0530] "GET /EmployeeManagementSystem/save?name=Vignesh&email=vigneshviguu%40gmail.com&password=Shibal%40123&age=22&gender=male&mobile=9987456122&department=CSE&address=Satynapallii HTTP/1.1" 200 6791
+127.0.0.1 - - [18/May/2026:20:57:47 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [18/May/2026:20:57:48 +0530] "GET /Welcome/rcb HTTP/1.1" 200 38
+0:0:0:0:0:0:0:1 - - [18/May/2026:20:57:48 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [18/May/2026:20:57:51 +0530] "GET /Welcome/rcb HTTP/1.1" 200 54
+0:0:0:0:0:0:0:1 - - [18/May/2026:20:57:52 +0530] "GET /Welcome/rcb HTTP/1.1" 200 70
+0:0:0:0:0:0:0:1 - - [18/May/2026:21:06:32 +0530] "GET /HttpExample/csk HTTP/1.1" 200 59

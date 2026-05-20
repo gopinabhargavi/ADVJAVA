@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;FactorialJsp&apos; to &apos;FactorialJSP&apos;" description="Rename resource &apos;FactorialJsp&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/FactorialJsp" name="FactorialJSP" stamp="1778739918075" updateReferences="true"/>
+</session>
